@@ -1,6 +1,6 @@
 ---
 title: ¿Café extranjero en una barra mexicana? Pues… depende.
-description: Hace poco vi una publicación de cierta tienda de café mexicano que lanzaba una serie de argumentos en contra de promover granos extranjeros en una barra nacional. Y aunque me parecieron interesantes, no estoy 100 % a favor ni en contra. Más bien, creo que hay matices que vale la pena discutir sin tanto dramatismo ni co
+description: '¿Debe una barra mexicana servir café extranjero? No estamos 100 % a favor ni en contra: los matices que vale la pena discutir, sin dramatismo ni complejos.'
 date: '2025-07-23'
 updated: '2025-07-23'
 author: José Salcido

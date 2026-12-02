@@ -1,6 +1,6 @@
 ---
 title: ¿Por qué fluctúa tanto el precio del café verde?
-description: El precio del café verde en grano es uno de los temas más importantes para quienes trabajamos en la industria del café. Ya sea que tengas una cafetería, un negocio de tostado, o simplemente seas un apasionado del café, habrás notado cómo el costo por tú café puede variar de manera considerable desde 2023. En este post, exploraremos las principales razones detrás de estas fluctuaciones.
+description: 'Por qué el precio del café verde en grano sube y baja tanto desde 2023, y qué significa para cafeterías, tostadores y quienes compran café.'
 date: '2024-12-03'
 updated: '2024-12-03'
 author: José Salcido

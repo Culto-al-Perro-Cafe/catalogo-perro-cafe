@@ -1,6 +1,6 @@
 ---
 title: ¿Dónde comprar café tostado al mayoreo en México?
-description: En breve, te explicamos lo que debes procurar al comprar café tostado y asegurarte que sea de buena calidad. Ésta guía es en base a nuestra experiencia, la iremos actualizando. La diferencia entre un café promedio y uno que hace que el cliente regrese casi siempre empieza en el proveedor. Si estás abriendo una cafeterí
+description: 'Qué revisar antes de comprar café tostado al mayoreo en México: frescura, proveedor, cuánto compra un negocio y por qué conviene ir directo con un tostador.'
 date: '2026-03-14'
 updated: '2026-05-14'
 author: Antonio Martinez

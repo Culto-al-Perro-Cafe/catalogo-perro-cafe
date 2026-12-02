@@ -1,6 +1,6 @@
 ---
 title: El viaje de tostar café
-description: El fascinante mundo del café va mucho más allá de una simple taza por la mañana. Como tostador profesional en Culto al Perro Café, he descubierto un universo de aromas, sabores y técnicas que han transformado mi perspectiva sobre esta bebida legendaria.
+description: 'Del sartén al tostador profesional: lo que hemos aprendido tostando café en Culto al Perro Café, sus desafíos y consejos para los amantes del café.'
 date: '2024-10-28'
 updated: '2024-10-28'
 author: José Salcido

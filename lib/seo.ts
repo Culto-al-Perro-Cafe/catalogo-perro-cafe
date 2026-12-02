@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { blogSection, type BlogConfig } from "@/config/blogs";
 import { productLines, type ProductLine } from "@/config/lines";
+import { specRows, type Bean } from "@/config/beans";
 import type { Article } from "@/lib/blog";
 import { siteConfig } from "@/config/site";
 import { routes } from "@/lib/routes";
@@ -27,7 +28,9 @@ export function pageMetadata({
   /** Blog posts: Open Graph "article" with dates and author. */
   article?: { publishedTime: string; modifiedTime?: string; author: string };
 }): Metadata {
-  const fullTitle = `${title} | ${siteConfig.shortName}`;
+  // Search results show ~60 characters: keep " | <brand>" only when it fits.
+  const branded = `${title} | ${siteConfig.shortName}`;
+  const fullTitle = branded.length <= 60 ? branded : title;
   // Pages without their own photo share the site image (app/opengraph-image.tsx); without this, the
   // page's openGraph object replaces the layout's and the image is lost.
   const ogImage = image ?? { src: "/opengraph-image", alt: siteConfig.name };
@@ -40,7 +43,7 @@ export function pageMetadata({
     images: [{ url: ogImage.src, alt: ogImage.alt }],
   };
   return {
-    title,
+    title: { absolute: fullTitle },
     description,
     alternates: { canonical: path },
     ...(article && { authors: [{ name: article.author }] }),
@@ -175,6 +178,29 @@ export function productLineJsonLd(line: ProductLine) {
     breadcrumbJsonLd([
       { name: siteConfig.line.breadcrumbRoot, path: routes.home },
       { name: line.name, path: routes.line(line.slug) },
+    ]),
+  ];
+}
+
+/** Ficha técnica: the coffee as a Product (no offer: the page shows no price) plus its breadcrumb. */
+export function beanJsonLd(bean: Bean, description: string) {
+  const url = absoluteUrl(routes.ficha(bean.slug));
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      name: bean.name,
+      description,
+      category: "Café tostado",
+      url,
+      image: absoluteUrl(bean.image.src),
+      brand: { "@type": "Brand", name: siteConfig.shortName },
+      manufacturer: { "@id": organizationId },
+      additionalProperty: specRows(bean).map((spec) => ({ "@type": "PropertyValue", name: spec.label, value: spec.value })),
+    },
+    breadcrumbJsonLd([
+      { name: siteConfig.shortName, path: routes.home },
+      { name: bean.name, path: routes.ficha(bean.slug) },
     ]),
   ];
 }

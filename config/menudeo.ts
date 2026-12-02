@@ -7,9 +7,9 @@
 export const menudeoConfig = {
   title: "Compra por Bolsa",
   subtitle: "Café tostado con envío gratis a todo México.",
-  seoTitle: "Compra por Bolsa · Presentaciones de 250gr y 1Kg. Contamos con Kit de muestras.",
+  seoTitle: "Café tostado en bolsa de 250 g y 1 kg",
   seoDescription:
-    "Compra nuestro café tostado en bolsa para tu casa directo en Mercado Libre: Natural Honey Veracruz, Lavado Veracruz, Lavado Chiapas, Tueste Intenso, Descafeinado y Geisha/Marsellesa.",
+    "Compra nuestro café tostado en bolsa de 250 g y 1 kg: Ambar Bourbon, Natural Honey, Lavado Veracruz, Lavado Chiapas y más. Envío gratis a todo México.",
 
   /** Bean slugs sold here, in order (config/beans.ts). */
   products: ["ambar-bourbon-puebla", "natural-honey-veracruz", "lavado-veracruz", "lavado-chiapas", "tueste-intenso", "descafeinado"],

@@ -1,6 +1,7 @@
 ---
 title: 'Cómo abrir una cafetería en México en 2026: guía completa para emprendedores'
-description: Aprende paso a paso cómo abrir una cafetería en México en 2026. Requisitos legales, costos iniciales, equipo necesario y estrategias para lograr rentabilidad. Guía enfocada en dueños de negocios.
+seoTitle: 'Cómo abrir una cafetería en México (guía 2026)'
+description: 'Cómo abrir una cafetería en México en 2026, paso a paso: requisitos legales, costos iniciales, equipo necesario y estrategias para que sea rentable.'
 date: '2026-05-29'
 updated: '2026-05-29'
 author: José Salcido

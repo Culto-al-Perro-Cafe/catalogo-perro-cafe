@@ -23,7 +23,7 @@ const buyAction: Action = { label: "Comprar café", href: routes.menudeo };
 export const aboutConfig = {
   seoTitle: "Sobre nosotros · Café mexicano tostado sin pretensión",
   seoDescription:
-    "Culto al Perro Café tuesta café mexicano consistente para personas, restaurantes, cafeterías y oficinas. Café bueno, sin pretensión y listo para tomarse todos los días.",
+    "Tostamos café mexicano consistente para personas, restaurantes, cafeterías y oficinas. Café bueno, sin pretensión y listo para tomarse todos los días.",
 
   hero: {
     eyebrow: "Sobre Culto al Perro Café",

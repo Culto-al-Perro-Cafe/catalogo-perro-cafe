@@ -9,7 +9,8 @@ import { salesFormConfig } from "@/config/sales-form";
 import { utmConfig } from "@/config/utm";
 import { trackAttrs } from "@/lib/analytics";
 import { routes } from "@/lib/routes";
-import { pageMetadata } from "@/lib/seo";
+import { beanJsonLd, pageMetadata } from "@/lib/seo";
+import { JsonLd } from "@/components/site/JsonLd";
 import { withUtm } from "@/lib/utm";
 import { BackBar } from "@/components/site/BackBar";
 import { BackButton } from "@/components/ui/BackButton";
@@ -72,6 +73,7 @@ export default async function FichaPage({ params }: PageProps<"/fichas/[slug]">)
 
   return (
     <div className={styles.page}>
+      <JsonLd data={beanJsonLd(bean, fichaDescription(bean))} />
       <BackBar
         back={<BackButton label={cfg.backLabel} fallbackHref={routes.menudeo} />}
         breadcrumb={

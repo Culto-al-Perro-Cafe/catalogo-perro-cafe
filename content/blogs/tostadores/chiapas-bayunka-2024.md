@@ -1,6 +1,6 @@
 ---
 title: Chiapas Bayunka - Finca Nuevo México 2024
-description: En Culto al Perro Café, cada café tostado y cada taza trata de tener una historia, y Bayunka es una de las más especiales que tenemos en nuestras manos. Este blend combina tradición y dedicación en cada grano, este café es cosechado por Finca Nuevo México en Chiapas.
+description: 'Bayunka: un blend de Chiapas cosechado por Finca Nuevo México, y la historia de uno de los cafés más especiales que hemos tostado en Culto al Perro Café.'
 date: '2024-11-10'
 updated: '2024-11-10'
 author: José Salcido

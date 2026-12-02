@@ -7,9 +7,9 @@ import type { MarketplaceId } from "./marketplaces";
 type Photo = { src: string; alt: string };
 
 export const kitConfig = {
-  seoTitle: "Kit para probar café de especialidad · Prueba nuestros 4 granos",
+  seoTitle: "Kit para probar café de especialidad",
   seoDescription:
-    "El kit para probar café de especialidad trae nuestros cuatro granos para espresso en una caja, para que los pruebes en tu negocio o en tu casa. Envío gratis a todo México.",
+    "Nuestros cuatro granos para espresso en una caja, para que los pruebes en tu negocio o en tu casa. Cómpralo en Mercado Libre, Amazon o TikTok Shop.",
 
   /** Kit listing per marketplace (config/marketplaces.ts). Leave one out when the kit isn't sold there. */
   shop: {
