@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { beans, fichaConfig as cfg, getBean, hasFicha, specRows } from "@/config/beans";
+import { beans, fichaConfig as cfg, getBean, hasFicha, specRows, type Bean } from "@/config/beans";
 import { analyticsEvents } from "@/config/analytics";
 import { productLines } from "@/config/lines";
 import { marketplaces } from "@/config/marketplaces";
@@ -18,6 +18,14 @@ import { Icon } from "@/components/ui/Icon";
 import { MarketplaceLogo } from "@/components/ui/MarketplaceLogo";
 import styles from "./page.module.css";
 
+/** Search snippet (~155 characters): tasting notes, then origin and process, cut at a word. */
+function fichaDescription(bean: Bean): string {
+  const facts = [bean.specs.origen && `Origen: ${bean.specs.origen}`, bean.specs.proceso && `Proceso: ${bean.specs.proceso}`];
+  const text = [bean.notes ? `${bean.name}: ${bean.notes.replace(/[.\s]+$/, "")}` : bean.name, ...facts].filter(Boolean).join(". ") + ".";
+  if (text.length <= 155) return text;
+  return text.slice(0, 154).replace(/\s+\S*$/, "").replace(/[,.:;]$/, "") + "…";
+}
+
 /** Only beans with a data sheet (config/beans.ts) have a ficha page; anything else is a 404. */
 export const dynamicParams = false;
 
@@ -28,10 +36,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps<"/fichas/[slug]">): Promise<Metadata> {
   const bean = getBean((await params).slug);
   if (!hasFicha(bean)) return {};
-  const facts = specRows(bean).map((s) => `${s.label}: ${s.value}`).join(". ");
   return pageMetadata({
     title: `${bean.name} · ${cfg.label}`,
-    description: [bean.notes, facts].filter(Boolean).join(". ").slice(0, 300),
+    description: fichaDescription(bean),
     path: routes.ficha(bean.slug),
     image: bean.image,
   });

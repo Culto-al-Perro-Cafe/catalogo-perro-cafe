@@ -7,10 +7,10 @@ export const legacyRedirects: { source: string; destination: string }[] = [
   { source: "/products/caja-catadora-del-perro", destination: "/kit" },
   { source: "/products/caja-de-muestras-de-cafe-empieza-aqui", destination: "/kit" },
 
-  // Retail coffees and their collection → Menudeo (sold on Mercado Libre).
-  { source: "/products/cafe-tostado-veracruz-honey-natural", destination: "/menudeo" },
-  { source: "/products/cafe-tostado-veracruz", destination: "/menudeo" },
-  { source: "/products/cafe-tostado-chiapas-americana", destination: "/menudeo" },
+  // Retail coffees → their ficha técnica; the rest of the collection → Menudeo (sold on Mercado Libre).
+  { source: "/products/cafe-tostado-veracruz-honey-natural", destination: "/fichas/natural-honey-veracruz" },
+  { source: "/products/cafe-tostado-veracruz", destination: "/fichas/lavado-veracruz" },
+  { source: "/products/cafe-tostado-chiapas-americana", destination: "/fichas/lavado-chiapas" },
   { source: "/products/cafe-tostado-veracruz-san-felipe-tradicional", destination: "/menudeo" },
   { source: "/collections/nuestro-cafe", destination: "/menudeo" },
 

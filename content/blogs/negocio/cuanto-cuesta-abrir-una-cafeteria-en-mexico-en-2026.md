@@ -92,7 +92,6 @@ En **Culto al Perro Café** te ayudamos a calcular cuánto café necesitas y te 
 
 - [SAT México](https://www.sat.gob.mx/) – Trámites fiscales
 - [COFEPRIS](https://www.gob.mx/cofepris) – Permisos sanitarios
-- [INADEM](https://www.inadem.gob.mx/) – Apoyo a emprendedores
 - [Blog de negocios de café](/blogs/negocio)
 
 Precios y requisitos consultados en 2024–2026. Los montos pueden variar según ciudad y condiciones del mercado.

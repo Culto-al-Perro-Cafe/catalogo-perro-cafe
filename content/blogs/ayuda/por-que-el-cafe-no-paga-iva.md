@@ -51,9 +51,9 @@ Listo para tu contabilidad.
 
 ## Prueba nuestros cafés {#comprar}
 
-- [Veracruz Lavado](https://www.perro.cafe/products/cafe-tostado-veracruz)
-- [Veracruz Honey/Natural](https://www.perro.cafe/products/cafe-tostado-veracruz-honey-natural)
-- [Chiapas Americana](https://www.perro.cafe/products/cafe-tostado-chiapas-americana)
+- [Veracruz Lavado](/fichas/lavado-veracruz)
+- [Veracruz Honey/Natural](/fichas/natural-honey-veracruz)
+- [Chiapas Americana](/fichas/lavado-chiapas)
 
 **Nota legal corta:** Esto es información general, no asesoría fiscal. Para casos específicos, consulta a tu contador.
 

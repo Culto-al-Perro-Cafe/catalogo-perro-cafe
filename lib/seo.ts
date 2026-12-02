@@ -28,13 +28,16 @@ export function pageMetadata({
   article?: { publishedTime: string; modifiedTime?: string; author: string };
 }): Metadata {
   const fullTitle = `${title} | ${siteConfig.shortName}`;
+  // Pages without their own photo share the site image (app/opengraph-image.tsx); without this, the
+  // page's openGraph object replaces the layout's and the image is lost.
+  const ogImage = image ?? { src: "/opengraph-image", alt: siteConfig.name };
   const shared = {
     locale: siteConfig.locale,
     siteName: siteConfig.name,
     url: path,
     title: fullTitle,
     description,
-    ...(image && { images: [{ url: image.src, alt: image.alt }] }),
+    images: [{ url: ogImage.src, alt: ogImage.alt }],
   };
   return {
     title,
@@ -50,7 +53,7 @@ export function pageMetadata({
           authors: [article.author],
         }
       : { ...shared, type: "website" },
-    twitter: { card: "summary_large_image", title: fullTitle, description },
+    twitter: { card: "summary_large_image", title: fullTitle, description, images: [ogImage.src] },
   };
 }
 

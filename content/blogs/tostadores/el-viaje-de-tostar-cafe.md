@@ -60,4 +60,4 @@ El mundo del café es fascinante y siempre cambiante. Como tostador, mi misión 
 
 ¡Bienvenidos a este valiente mundo del café!
 
-PS: Si quieres comprarnos café, puedes hacerlo [en la tienda de Culto al Perro Café](https://tienda.perro.cafe).
+PS: Si quieres comprarnos café, puedes hacerlo [en la tienda de Culto al Perro Café](/menudeo).
