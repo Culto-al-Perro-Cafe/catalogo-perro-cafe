@@ -21,3 +21,10 @@
   white-space: nowrap;
   text-overflow: ellipsis;
 }
+
+/* Phones: the back button already says where it goes; a truncated trail adds nothing. */
+@media (max-width: 639px) {
+  .crumb {
+    display: none;
+  }
+}

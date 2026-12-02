@@ -152,6 +152,12 @@
 }
 
 @media (max-width: 639px) {
+  .columnTitle,
+  .socialLabel,
+  .bottom {
+    font-size: 12px;
+  }
+
   .top {
     padding: 40px var(--page-pad) 24px;
   }

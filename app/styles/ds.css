@@ -369,4 +369,12 @@
       transform: none;
     }
   }
+
+  /* Phones: 10px labels and small buttons read at 12px (design: mobile-legibility rule). */
+  @media (max-width: 639px) {
+    .t-label,
+    .cp-btn:not([data-size="lg"]):not([data-size="xl"]):not([data-variant="link"]) {
+      font-size: 12px;
+    }
+  }
 }
